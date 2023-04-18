@@ -36,4 +36,3 @@ class MainActivity : AppCompatActivity() {
         return navController.navigateUp(appBarConfiguration) || super.onSupportNavigateUp()
     }
 }
-//"handled the up navigation when clicking home button in drawer from secondary destination"
